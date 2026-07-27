@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Verhindere Endlos-Schleifen: Wenn die Anfrage schon auf /public/ zeigt, nichts tun
+    RewriteRule ^public/ - [L]
+
+    # Leite alle anderen Anfragen transparent in den /public/ Ordner um
+    RewriteRule ^(.*)$ public/$1 [L,QSA]
+</IfModule>
+
+# Optionale Sicherheitsmaßnahme: Verstecke den Verzeichnisinhalt
+Options -Indexes

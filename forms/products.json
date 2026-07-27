@@ -1,0 +1,36 @@
+{
+  "form": {
+    "name": "wine_form",
+    "method": "post",
+    "db_table": "wines_products",
+    "db_primary_id": "id",
+    "fields": [
+      {
+        "name": "title",
+        "label": "Name Wine",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "year",
+        "label": "Year",
+        "type": "text"
+      },
+      {
+        "name": "quantity",
+        "label": "Anzahl (Flaschen)",
+        "type": "text",
+        "default": "1"
+      },
+      {
+        "name": "cost",
+        "label": "Cost (€)",
+        "type": "text"
+      },
+      {
+        "type": "submit",
+        "value": "Speichern"
+      }
+    ]
+  }
+}
